@@ -6,6 +6,7 @@ abbr[title] {
 
 h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
+    color: var(--heading-color);
 }
 
 /* Top Header */
@@ -29,9 +30,16 @@ h1, h2, h3, h4, h5, h6 {
     line-height: 36px;
 }
 
+@media (max-width: 767px) {
+    .phpdocumentor-top-header {
+        padding: 0 1.25rem;
+    }
+}
+
 .phpdocumentor-top-header .phpdocumentor-section {
     width: auto;
     max-width: none;
+    padding: 0;
     flex: 1;
 }
 
@@ -72,9 +80,14 @@ h1, h2, h3, h4, h5, h6 {
     height:auto;
 }
 
-@media (max-width: 549px) {
+@media (max-width: 767px) {
     .site-logo img {
-        margin:0 auto;
+        width: auto;
+        max-height: 30px;
+    }
+
+    .site-branding {
+        margin: 1.3125rem 0;
     }
 }
 
@@ -323,21 +336,24 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 main.phpdocumentor {
-    margin-top: 4em;
-    margin-bottom: 4em;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
 }
 
-@media (max-width: 1024px) {
+main.phpdocumentor > .phpdocumentor-section {
+    width: 100%;
+    max-width: 100rem;
+    padding: 0 2rem;
+}
+
+@media (max-width: 767px) {
     main.phpdocumentor {
-        margin-top: 3em;
-        margin-bottom: 3em;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
     }
-}
 
-@media (max-width: 549px) {
-    main.phpdocumentor {
-        margin-top: 2em;
-        margin-bottom: 2em;
+    main.phpdocumentor > .phpdocumentor-section {
+        padding: 0 1.25rem;
     }
 }
 
@@ -408,7 +424,7 @@ main.phpdocumentor::after {
     }
 
     .main-navigation a {
-        color:rgba(15,23,39,.85);
+        color: var(--text-color);
         font-weight:500;
         transition: all ease-in-out .2s;
     }
