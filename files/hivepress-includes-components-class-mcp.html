@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>HivePress Code Reference</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../images/favicon.png" />
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png"/>
+    <link rel="apple-touch-icon" sizes="72x72" href="../images/apple-touch-icon-72x72.png"/>
+    <link rel="apple-touch-icon" sizes="114x114" href="../images/apple-touch-icon-114x114.png"/>
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/base.css?updated=1797972777">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/template.css?updated=1797972777">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
+            <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/js/all.min.js" integrity="sha256-0vuk8LXoyrmCjp1f0O300qo1M75ZQyhH9X3J6d+scmk=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tarekraafat/autocomplete.js@7.2.0/dist/js/autoComplete.min.js"></script>
+        <script src="../js/prism.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            window.dispatchEvent(new HashChangeEvent('hashchange'));
+        });
+    </script>
+</head>
+<body id="top">
+    <header class="phpdocumentor-top-header">
+    <section class="phpdocumentor-section">
+        <div class="site-branding">
+            <a class="site-logo" href="../index.html"><img width="126" height="41" src="../images/logo.svg" alt="HivePress Code Reference" /></a>
+        </div>
+        <nav class="main-navigation">
+            <ul>
+                <li><a href="https://docs.hivepress.io/ai-assistant/" target="_blank">AI Assistant</a></li>
+                <li><a href="https://docs.hivepress.io/development/" target="_blank">Docs</a></li>
+                <li><a href="https://community.hivepress.io/" target="_blank">Community</a></li>
+            </ul>
+        </nav>
+    </section>
+</header>
+    
+    <main class="phpdocumentor">
+        <div class="phpdocumentor-section">
+            <aside class="phpdocumentor-column -four phpdocumentor-sidebar">
+    
+    <section class="phpdocumentor-sidebar__category">
+        <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
+                                <h3 class="phpdocumentor-sidebar__root-namespace"><a href="../namespaces/default.html"><abbr title="\">Global</abbr></a></h3>
+                                        <h4 class="phpdocumentor-sidebar__root-namespace"><a href="../namespaces/hivepress.html"><abbr title="\HivePress">HivePress</abbr></a></h4>
+                <ul class="phpdocumentor-list">
+                                            <li><a href="../namespaces/hivepress-blocks.html"><abbr title="\HivePress\Blocks">Blocks</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-components.html"><abbr title="\HivePress\Components">Components</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-controllers.html"><abbr title="\HivePress\Controllers">Controllers</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-emails.html"><abbr title="\HivePress\Emails">Emails</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-fields.html"><abbr title="\HivePress\Fields">Fields</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-forms.html"><abbr title="\HivePress\Forms">Forms</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-helpers.html"><abbr title="\HivePress\Helpers">Helpers</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-integrations.html"><abbr title="\HivePress\Integrations">Integrations</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-menus.html"><abbr title="\HivePress\Menus">Menus</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-models.html"><abbr title="\HivePress\Models">Models</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-queries.html"><abbr title="\HivePress\Queries">Queries</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-templates.html"><abbr title="\HivePress\Templates">Templates</abbr></a></li>
+                                            <li><a href="../namespaces/hivepress-traits.html"><abbr title="\HivePress\Traits">Traits</abbr></a></li>
+                                    </ul>
+                        </section>
+
+    
+    <section class="phpdocumentor-sidebar__category">
+        <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
+        <h3 class="phpdocumentor-sidebar__root-package"><a href="../indices/files.html">Files</a></h3>
+    </section>
+
+    <section class="phpdocumentor-sidebar__category">
+        <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
+                <h3 class="phpdocumentor-sidebar__root-package"><a href="../reports/deprecated.html">Deprecated</a></h3>
+        <h3 class="phpdocumentor-sidebar__root-package"><a href="../reports/markers.html">Markers</a></h3>
+        <h3 class="phpdocumentor-sidebar__root-package"><a href="../reports/errors.html">Errors</a></h3>
+    </section>
+</aside>
+
+            <div class="phpdocumentor-column -eight phpdocumentor-content">
+                    <ul class="phpdocumentor-breadcrumbs">
+    </ul>
+
+    <article class="phpdocumentor-element -file">
+        <h2 class="phpdocumentor-content__title">class-mcp.php</h2>
+
+                
+
+        
+                    <h3 class="phpdocumentor-elements__header" id="source-code">
+                Source code
+                <a href="#source-code" class="headerlink"><i class="fas fa-link"></i></a>
+            </h3>
+            <pre id="source-view" tabindex="-1" class="language-php line-numbers linkable-line-numbers"><code>&lt;?php
+/**
+ * MCP component.
+ *
+ * @package HivePress\Components
+ */
+
+namespace HivePress\Components;
+
+use HivePress\Helpers as hp;
+
+// Exit if accessed directly.
+defined( &#039;ABSPATH&#039; ) || exit;
+
+/**
+ * Implements integration with MCP.
+ */
+final class MCP extends Component {
+
+	/**
+	 * Class constructor.
+	 *
+	 * @param array $args Component arguments.
+	 */
+	public function __construct( $args = [] ) {
+
+		// Check MCP status.
+		if ( ! function_exists( &#039;wp_register_ability&#039; ) || ! get_option( &#039;hp_enable_mcp&#039; ) ) {
+			return;
+		}
+
+		// Register ability categories.
+		add_action( &#039;wp_abilities_api_categories_init&#039;, [ $this, &#039;register_ability_categories&#039; ] );
+
+		// Register abilities.
+		add_action( &#039;wp_abilities_api_init&#039;, [ $this, &#039;register_abilities&#039; ] );
+
+		// Add server instructions.
+		add_filter( &#039;mcp_adapter_default_server_config&#039;, [ $this, &#039;add_server_instructions&#039; ] );
+
+		if ( is_admin() ) {
+
+			// Add admin notices.
+			add_filter( &#039;hivepress/v1/admin_notices&#039;, [ $this, &#039;add_admin_notices&#039; ] );
+		}
+
+		parent::__construct( $args );
+	}
+
+	/**
+	 * Gets ability input schema.
+	 *
+	 * @param string $route_name Route name.
+	 * @param array  $args Ability arguments.
+	 * @param string $method Route method.
+	 * @return array
+	 */
+	protected function get_input_schema( $route_name, $args, $method ) {
+
+		// Set schema defaults.
+		$schema = [
+			&#039;type&#039;       =&gt; &#039;object&#039;,
+			&#039;properties&#039; =&gt; [],
+			&#039;required&#039;   =&gt; [],
+		];
+
+		foreach ( (array) hp\get_array_value( $args, &#039;input_form&#039; ) as $form_name ) {
+
+			// Get form.
+			$form = hp\create_class_instance( &#039;\HivePress\Forms\\&#039; . $form_name );
+
+			if ( ! $form ) {
+				continue;
+			}
+
+			// Get category attributes.
+			// @todo remove when forms without a category contain only general fields.
+			$model      = $form::get_meta( &#039;model&#039; );
+			$attributes = array_diff_key( hivepress()-&gt;attribute-&gt;get_attributes( $model ), hivepress()-&gt;attribute-&gt;get_attributes( $model, [] ) );
+
+			// Add form fields.
+			foreach ( $form-&gt;get_fields() as $field ) {
+				$field_schema = $field-&gt;get_schema();
+
+				if ( ! $field_schema || $field-&gt;is_disabled() || &#039;hidden&#039; === $field-&gt;get_display_type() || isset( $attributes[ $field-&gt;get_name() ] ) || isset( $schema[&#039;properties&#039;][ $field-&gt;get_name() ] ) ) {
+					continue;
+				}
+
+				// @todo remove decoding when strings are unescaped at the source.
+				$field_schema = array_merge(
+					$field_schema,
+					array_filter(
+						[
+							&#039;title&#039;       =&gt; wp_specialchars_decode( $field-&gt;get_label( $field-&gt;get_arg( &#039;placeholder&#039; ) ), ENT_QUOTES ),
+							&#039;description&#039; =&gt; wp_specialchars_decode( wp_strip_all_tags( trim( $field-&gt;get_description() . &#039; &#039; . hp\get_array_value( $field_schema, &#039;description&#039; ) ) ), ENT_QUOTES ),
+						]
+					)
+				);
+
+				if ( $field-&gt;is_required() ) {
+					if ( ! in_array( $method, [ &#039;GET&#039;, &#039;PATCH&#039; ], true ) ) {
+						$schema[&#039;required&#039;][] = $field-&gt;get_name();
+					}
+				} else {
+
+					// Allow empty value.
+					$field_schema[&#039;type&#039;] = array_merge( (array) $field_schema[&#039;type&#039;], [ &#039;null&#039; ] );
+
+					if ( isset( $field_schema[&#039;enum&#039;] ) ) {
+						$field_schema[&#039;enum&#039;][] = null;
+					}
+				}
+
+				$schema[&#039;properties&#039;][ $field-&gt;get_name() ] = $field_schema;
+			}
+		}
+
+		// Add custom parameters.
+		$custom_schema = hp\get_array_value( $args, &#039;input_schema&#039; );
+
+		if ( $custom_schema ) {
+			$schema[&#039;properties&#039;] = array_merge( $schema[&#039;properties&#039;], (array) hp\get_array_value( $custom_schema, &#039;properties&#039; ) );
+			$schema[&#039;required&#039;]   = array_merge( $schema[&#039;required&#039;], (array) hp\get_array_value( $custom_schema, &#039;required&#039; ) );
+		}
+
+		// Add URL parameters.
+		foreach ( hivepress()-&gt;router-&gt;get_url_params( $route_name, true ) as $param =&gt; $pattern ) {
+			if ( &#039;\d+&#039; === $pattern ) {
+				$schema[&#039;properties&#039;][ $param ] = [
+					&#039;type&#039;    =&gt; &#039;integer&#039;,
+					&#039;minimum&#039; =&gt; 1,
+				];
+			} else {
+				$schema[&#039;properties&#039;][ $param ] = [
+					&#039;type&#039;    =&gt; &#039;string&#039;,
+					&#039;pattern&#039; =&gt; &#039;^&#039; . $pattern . &#039;$&#039;,
+				];
+			}
+
+			$schema[&#039;required&#039;][] = $param;
+		}
+
+		$schema[&#039;required&#039;] = array_values( array_unique( $schema[&#039;required&#039;] ) );
+
+		// Remove empty values.
+		$schema = array_filter( $schema );
+
+		// Allow empty input.
+		$schema[&#039;default&#039;] = [];
+
+		return $schema;
+	}
+
+	/**
+	 * Executes ability.
+	 *
+	 * @param string $route_name Route name.
+	 * @param mixed  $input Ability input.
+	 * @return mixed
+	 */
+	protected function execute_ability( $route_name, $input ) {
+		$input = (array) $input;
+
+		// Get route.
+		$route = hivepress()-&gt;router-&gt;get_route( $route_name );
+
+		// Get URL parameters.
+		$url_params = array_intersect_key( $input, hivepress()-&gt;router-&gt;get_url_params( $route_name, true ) );
+
+		// Create request.
+		$request = \WP_REST_Request::from_url( hivepress()-&gt;router-&gt;get_url( $route_name, $url_params ) );
+
+		if ( ! $request ) {
+			return new \WP_Error( &#039;hivepress_mcp_invalid_route&#039;, get_status_header_desc( 404 ), [ &#039;status&#039; =&gt; 404 ] );
+		}
+
+		$request-&gt;set_route( untrailingslashit( $request-&gt;get_route() ) );
+		$request-&gt;set_method( hp\get_array_value( $route, &#039;method&#039;, &#039;GET&#039; ) );
+
+		// Set request parameters.
+		$params = array_diff_key( $input, $url_params );
+
+		if ( &#039;GET&#039; === $request-&gt;get_method() ) {
+			$request-&gt;set_query_params( array_merge( $request-&gt;get_query_params(), $params ) );
+		} else {
+			$request-&gt;set_body_params( $params );
+		}
+
+		// Get response.
+		$response = rest_do_request( $request );
+		$data     = $response-&gt;get_data();
+
+		if ( $response-&gt;is_error() ) {
+
+			// Get error messages.
+			$messages = array_filter( array_column( (array) hp\get_array_value( hp\get_array_value( $data, &#039;error&#039; ), &#039;errors&#039; ), &#039;message&#039; ), &#039;is_string&#039; );
+
+			if ( ! $messages ) {
+				$messages = [ hp\get_array_value( $data, &#039;message&#039;, get_status_header_desc( $response-&gt;get_status() ) ) ];
+			}
+
+			// @todo remove decoding when strings are unescaped at the source.
+			return new \WP_Error( &#039;hivepress_mcp_request_failed&#039;, wp_specialchars_decode( implode( &#039; &#039;, $messages ), ENT_QUOTES ), [ &#039;status&#039; =&gt; $response-&gt;get_status() ] );
+		}
+
+		return hp\get_array_value( $data, &#039;data&#039;, $data );
+	}
+
+	/**
+	 * Registers ability categories.
+	 */
+	public function register_ability_categories() {
+		wp_register_ability_category(
+			&#039;hivepress&#039;,
+			[
+				&#039;label&#039;       =&gt; hivepress()-&gt;get_name(),
+				&#039;description&#039; =&gt; __( &#039;Abilities that retrieve or manage listings and other HivePress content.&#039;, &#039;hivepress&#039; ),
+			]
+		);
+	}
+
+	/**
+	 * Registers abilities.
+	 */
+	public function register_abilities() {
+		foreach ( hivepress()-&gt;router-&gt;get_routes() as $route_name =&gt; $route ) {
+
+			// Check route.
+			if ( empty( $route[&#039;mcp&#039;] ) || empty( $route[&#039;rest&#039;] ) || ! isset( $route[&#039;action&#039;] ) ) {
+				continue;
+			}
+
+			// Get arguments.
+			$args = is_array( $route[&#039;mcp&#039;] ) ? $route[&#039;mcp&#039;] : [];
+
+			// Get method.
+			$method = strtoupper( hp\get_array_value( $route, &#039;method&#039;, &#039;GET&#039; ) );
+
+			// Register ability.
+			// @todo remove decoding when strings are unescaped at the source.
+			wp_register_ability(
+				&#039;hivepress/&#039; . str_replace( &#039;_&#039;, &#039;-&#039;, preg_replace( &#039;/_(action|resource)$/&#039;, &#039;&#039;, $route_name ) ),
+				[
+					&#039;label&#039;               =&gt; wp_specialchars_decode( hp\get_array_value( $args, &#039;label&#039; ), ENT_QUOTES ),
+					&#039;description&#039;         =&gt; wp_specialchars_decode( hp\get_array_value( $args, &#039;description&#039; ), ENT_QUOTES ),
+					&#039;category&#039;            =&gt; &#039;hivepress&#039;,
+					&#039;input_schema&#039;        =&gt; $this-&gt;get_input_schema( $route_name, $args, $method ),
+
+					&#039;permission_callback&#039; =&gt; function () {
+						return current_user_can( &#039;edit_others_posts&#039; );
+					},
+
+					&#039;execute_callback&#039;    =&gt; function ( $input = null ) use ( $route_name ) {
+						return $this-&gt;execute_ability( $route_name, $input );
+					},
+
+					&#039;meta&#039;                =&gt; [
+						&#039;annotations&#039; =&gt; [
+							&#039;readonly&#039;    =&gt; &#039;GET&#039; === $method,
+							&#039;destructive&#039; =&gt; &#039;DELETE&#039; === $method,
+							&#039;idempotent&#039;  =&gt; &#039;POST&#039; !== $method,
+						],
+
+						&#039;mcp&#039;         =&gt; [
+							&#039;public&#039; =&gt; true,
+						],
+					],
+				]
+			);
+		}
+	}
+
+	/**
+	 * Adds server instructions.
+	 *
+	 * @param array $config Server configuration.
+	 * @return array
+	 */
+	public function add_server_instructions( $config ) {
+		if ( ! is_array( $config ) ) {
+			return $config;
+		}
+
+		$config[&#039;server_description&#039;] = trim( hp\get_array_value( $config, &#039;server_description&#039;, &#039;&#039; ) . &quot;\n\n&quot; . &#039;HivePress is a directory and marketplace plugin that turns this WordPress site into a listing website, such as a business directory, classifieds website, job board, real estate website or service marketplace, where vendors add and manage listings, while users search and view them. Its abilities manage the site\&#039;s HivePress content and settings, and HivePress extensions may add abilities for other features, such as reviews, messages or bookings. Documentation: https://docs.hivepress.io/&#039; );
+
+		return $config;
+	}
+
+	/**
+	 * Adds admin notices.
+	 *
+	 * @param array $notices Admin notices.
+	 * @return array
+	 */
+	public function add_admin_notices( $notices ) {
+		if ( ! hp\is_plugin_active( &#039;WP\MCP\Core\McpAdapter&#039; ) ) {
+			$notices[&#039;mcp_adapter_required&#039;] = [
+				&#039;type&#039;        =&gt; &#039;error&#039;,
+				&#039;text&#039;        =&gt; sprintf( hivepress()-&gt;translator-&gt;get_string( &#039;plugin_required_for_feature&#039; ), &#039;&lt;a href=&quot;https://wordpress.org/plugins/mcp-adapter/&quot; target=&quot;_blank&quot;&gt;MCP Adapter&lt;/a&gt;&#039;, hivepress()-&gt;get_name() . &#039; MCP&#039; ),
+				&#039;dismissible&#039; =&gt; true,
+			];
+		}
+
+		return $notices;
+	}
+}
+</code></pre>
+            </article>
+            </div>
+        </div>
+        <a href="#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
+
+    </main>
+
+    <footer class="phpdocumentor phpdocumentor-footer">
+    <div class="phpdocumentor-section">
+        <span>HivePress Code Reference generated by <a href="http://www.phpdoc.org/">phpDocumentor</a> on December 22nd, 2026 at 08:52 pm.</span>
+    </div>
+</footer>
+
+    <script>
+        cssVars({});
+    </script>
+        </body>
+</html>
